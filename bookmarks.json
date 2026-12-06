@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:59:02.778Z",
-  "count": 25,
+  "generatedAt": "2026-12-06T16:04:47.181Z",
+  "count": 24,
   "items": [
     {
       "title": "快手-法本-赵健",
@@ -84,136 +84,6 @@
       "pathStr": "书签栏 / 法本"
     },
     {
-      "title": "火山方舟 - Codingplan",
-      "url": "https://console.volcengine.com/ark/region:cn-beijing/subscription/coding-plan",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "Kimi Code - 搭载 Kimi K2.7 Code 的 AI 编程 Agent 与 CLI 工具",
-      "url": "https://www.kimi.com/code/console?from=kfc_overview_topbar",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "阿里云百炼 Token Plan",
-      "url": "https://www.aliyun.com/benefit/scene/tokenplan?utm_content=se_1023347052",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "硅基流动 SiliconFlow - 致力于成为全球领先的 AI 能力提供商",
-      "url": "https://cloud.siliconflow.cn/me/expensebill",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "1Panel",
-      "url": "http://8.152.204.58:21648/0d5b55ad94",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "LangSmith",
-      "url": "https://smith.langchain.com/",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "台式机1Panel",
-      "url": "http://8.152.204.58:58888/zhaojian",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "Deep Agents overview - Docs by LangChain",
-      "url": "https://docs.langchain.com/oss/python/deepagents/overview",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "代理 - MetaCubeXD",
-      "url": "http://8.152.204.58:19090/ui/#/proxies",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "OpenViking Studio",
-      "url": "http://192.168.2.2:1933/studio/home",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "Xiaomi MiMo 开放平台",
-      "url": "https://platform.xiaomimimo.com/console/balance",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "项目概览 | TokenPlus",
-      "url": "https://www.tokenplus.cn/workspace/8e56d096-a581-4b6b-80b7-e1d252e562ab/overview",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
-      "title": "New API",
-      "url": "https://newapi.zhaojian.xin/dashboard/overview",
-      "path": [
-        "书签栏",
-        "AI学习",
-        "Token"
-      ],
-      "pathStr": "书签栏 / AI学习 / Token"
-    },
-    {
       "title": "赵健做过的需求 - 轻雀文档",
       "url": "https://docs.qingque.cn/d/home/eZQCJtah9wvs23852GcOk6ai-?identityId=2MWdBeY0oMu#section=h.gse747xqfsd6",
       "path": [
@@ -231,12 +101,121 @@
       "pathStr": "书签栏"
     },
     {
-      "title": "07_FastAPI请求体_哔哩哔哩_bilibili",
-      "url": "https://www.bilibili.com/video/BV1kZxv66EaH/?spm_id_from=333.788.player.switch&vd_source=ceef1f3dff916f30aac7b85901f5d861&p=7",
+      "title": "火山方舟 - Codingplan",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/subscription/coding-plan",
       "path": [
-        "书签栏"
+        "书签栏",
+        "Token"
       ],
-      "pathStr": "书签栏"
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "Kimi Code - 搭载 Kimi K2.7 Code 的 AI 编程 Agent 与 CLI 工具",
+      "url": "https://www.kimi.com/code/console?from=kfc_overview_topbar",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "阿里云百炼 Token Plan",
+      "url": "https://www.aliyun.com/benefit/scene/tokenplan?utm_content=se_1023347052",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "硅基流动 SiliconFlow - 致力于成为全球领先的 AI 能力提供商",
+      "url": "https://cloud.siliconflow.cn/me/expensebill",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "1Panel",
+      "url": "http://8.152.204.58:21648/0d5b55ad94",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "LangSmith",
+      "url": "https://smith.langchain.com/",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "台式机1Panel",
+      "url": "http://8.152.204.58:58888/zhaojian",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "Deep Agents overview - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "代理 - MetaCubeXD",
+      "url": "http://8.152.204.58:19090/ui/#/proxies",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "OpenViking Studio",
+      "url": "http://192.168.2.2:1933/studio/home",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "Xiaomi MiMo 开放平台",
+      "url": "https://platform.xiaomimimo.com/console/balance",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "项目概览 | TokenPlus",
+      "url": "https://www.tokenplus.cn/workspace/8e56d096-a581-4b6b-80b7-e1d252e562ab/overview",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
+    },
+    {
+      "title": "New API",
+      "url": "https://newapi.zhaojian.xin/dashboard/overview",
+      "path": [
+        "书签栏",
+        "Token"
+      ],
+      "pathStr": "书签栏 / Token"
     }
   ]
 }
