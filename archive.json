@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T16:04:47.181Z",
-  "count": 2312,
-  "activeCount": 24,
+  "updatedAt": "2026-12-26T12:04:19.578Z",
+  "count": 2319,
+  "activeCount": 30,
   "items": [
     {
       "url": "chrome-extension://eemcgdkfndhakfknompkggombfjjjeno/main.html#396",
@@ -153,49 +153,49 @@
     {
       "url": "http://192.168.2.2:1933/studio/home",
       "title": "OpenViking Studio",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
       "url": "http://8.152.204.58:19090/ui/#/proxies",
       "title": "代理 - MetaCubeXD",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
       "url": "http://8.152.204.58:21648/0d5b55ad94",
       "title": "1Panel",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
       "url": "http://8.152.204.58:58888/zhaojian",
       "title": "台式机1Panel",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -3513,7 +3513,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -8884,13 +8884,13 @@
     {
       "url": "https://cloud.siliconflow.cn/me/expensebill",
       "title": "硅基流动 SiliconFlow - 致力于成为全球领先的 AI 能力提供商",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -9589,13 +9589,13 @@
     {
       "url": "https://console.volcengine.com/ark/region:cn-beijing/subscription/coding-plan",
       "title": "火山方舟 - Codingplan",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11210,6 +11210,18 @@
       "active": false
     },
     {
+      "url": "https://developers.tripo3d.com/zh",
+      "title": "Tripo 开发者平台 — AI 3D 生成 API",
+      "pathStr": "书签栏 / 常用",
+      "path": [
+        "书签栏",
+        "常用"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
+    },
+    {
       "url": "https://developers.weixin.qq.com/community/pay",
       "title": "开发者专区 | 微信开放社区",
       "pathStr": "书签栏 / 工作 / flutter",
@@ -11641,7 +11653,7 @@
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
       "lastSeen": "2026-12-06T16:04:47.181Z",
-      "active": true
+      "active": false
     },
     {
       "url": "https://docs.oracle.com/javase/7/docs/technotes/guides/jni/spec/jniTOC.html",
@@ -11683,6 +11695,29 @@
       "active": false
     },
     {
+      "url": "https://docs.qingque.cn/d/home/eZQAt6DzReqH_q6qeIYCw7LMD?identityId=2MWdBeY0oMu",
+      "title": "鸿蒙弹窗治理需求提测文档 - 轻雀文档",
+      "pathStr": "书签栏",
+      "path": [
+        "书签栏"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
+    },
+    {
+      "url": "https://docs.qingque.cn/d/home/eZQAt6DzReqH_q6qeIYCw7LMD?identityId=2MWdBeY0oMu#section=h.7yd4rksu6yaa",
+      "title": "鸿蒙弹窗治理需求 - 轻雀文档",
+      "pathStr": "书签栏 / 法本",
+      "path": [
+        "书签栏",
+        "法本"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
+    },
+    {
       "url": "https://docs.qingque.cn/d/home/eZQC9ppylCld5bMv6E-KyNNtj?identityId=2MWdBeY0oMu",
       "title": "碰一碰功能_隔空手势分享功能_应用接续功能 - 轻雀文档",
       "pathStr": "书签栏 / 常用工具",
@@ -11709,13 +11744,12 @@
     {
       "url": "https://docs.qingque.cn/d/home/eZQCJtah9wvs23852GcOk6ai-?identityId=2MWdBeY0oMu#section=h.gse747xqfsd6",
       "title": "赵健做过的需求 - 轻雀文档",
-      "pathStr": "书签栏 / kuaishou",
+      "pathStr": "书签栏",
       "path": [
-        "书签栏",
-        "kuaishou"
+        "书签栏"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11792,7 +11826,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11804,7 +11838,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11816,7 +11850,19 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
+    },
+    {
+      "url": "https://docs.qq.com/sheet/DUkhJV3dQeEZ5ZE9r?aidPos=detail&no_promotion=1&is_blank_or_template=blank&tab=jth2s7",
+      "title": "12月",
+      "pathStr": "书签栏 / 法本",
+      "path": [
+        "书签栏",
+        "法本"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11828,7 +11874,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11840,7 +11886,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -11852,7 +11898,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -17788,6 +17834,18 @@
       "active": false
     },
     {
+      "url": "https://klingai.com/dev",
+      "title": "可灵AI开放平台｜AI视频与图片生成API",
+      "pathStr": "书签栏 / 常用",
+      "path": [
+        "书签栏",
+        "常用"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
+    },
+    {
       "url": "https://langchain-doc.cn/",
       "title": "LangChain 中文教程 | LangChain 中文文档",
       "pathStr": "书签栏 / AI学习",
@@ -18570,7 +18628,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -18728,6 +18786,18 @@
       "firstSeen": "2026-12-06T15:42:37.790Z",
       "lastSeen": "2026-12-06T15:47:35.983Z",
       "active": false
+    },
+    {
+      "url": "https://meituhub.cn/console",
+      "title": "开发者控制台 - API 密钥与用量管理 | MeituHub",
+      "pathStr": "书签栏 / 常用",
+      "path": [
+        "书签栏",
+        "常用"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
     },
     {
       "url": "https://mergeek.com/",
@@ -19132,14 +19202,14 @@
     },
     {
       "url": "https://newapi.zhaojian.xin/dashboard/overview",
-      "title": "New API",
-      "pathStr": "书签栏 / Token",
+      "title": "赵健中转站",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -19780,13 +19850,13 @@
     {
       "url": "https://platform.xiaomimimo.com/console/balance",
       "title": "Xiaomi MiMo 开放平台",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -20182,7 +20252,7 @@
         "书签栏"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -20748,13 +20818,13 @@
     {
       "url": "https://smith.langchain.com/",
       "title": "LangSmith",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -21938,6 +22008,18 @@
       "active": false
     },
     {
+      "url": "https://v.flomoapp.com/mine",
+      "title": "flomo",
+      "pathStr": "书签栏 / 常用",
+      "path": [
+        "书签栏",
+        "常用"
+      ],
+      "firstSeen": "2026-12-26T12:04:19.578Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
+      "active": true
+    },
+    {
       "url": "https://v2.cn.vuejs.org/v2/guide/",
       "title": "Vue2.js",
       "pathStr": "书签栏 / 工作 / uni-app和前端等",
@@ -22602,13 +22684,13 @@
     {
       "url": "https://www.aliyun.com/benefit/scene/tokenplan?utm_content=se_1023347052",
       "title": "阿里云百炼 Token Plan",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -27714,7 +27796,7 @@
         "法本"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -27858,13 +27940,13 @@
     {
       "url": "https://www.kimi.com/code/console?from=kfc_overview_topbar",
       "title": "Kimi Code - 搭载 Kimi K2.7 Code 的 AI 编程 Agent 与 CLI 工具",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
@@ -29040,13 +29122,13 @@
     {
       "url": "https://www.tokenplus.cn/workspace/8e56d096-a581-4b6b-80b7-e1d252e562ab/overview",
       "title": "项目概览 | TokenPlus",
-      "pathStr": "书签栏 / Token",
+      "pathStr": "书签栏 / 常用",
       "path": [
         "书签栏",
-        "Token"
+        "常用"
       ],
       "firstSeen": "2026-12-06T15:42:37.790Z",
-      "lastSeen": "2026-12-06T16:04:47.181Z",
+      "lastSeen": "2026-12-26T12:04:19.578Z",
       "active": true
     },
     {
